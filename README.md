@@ -2,15 +2,15 @@
   <img src="assets/hyperox.png" alt="Hyper-0x" width="120">
 </p>
 
-<h1 align="center">Hyper-0x runtime</h1>
+<h1 align="center">Hyper-0x ADE runtime</h1>
 
 <p align="center">
-  <b>Hyper-0x in your terminal.</b><br>
+  <b>Hyper-0x ADE in your terminal.</b><br>
   A terminal workspace for AI coding agents: tabs, panes and agent status, right inside the shell you already use.
 </p>
 
 <p align="center">
-  <a href="https://github.com/hyper-0x/h0x-ADE-Releases"><b>Hyper-0x app</b></a> ·
+  <a href="https://github.com/hyper-0x/h0x-ADE-Releases"><b>Hyper-0x ADE app</b></a> ·
   <a href="https://app.hyper0x.org"><b>Website</b></a> ·
   <a href="https://app.hyper0x.org/docs/"><b>Documentation</b></a> ·
   <a href="https://www.linkedin.com/company/hyper-0x"><b>LinkedIn</b></a> ·
